@@ -38,7 +38,7 @@ public:
             if (nums[mid] == target){
                 return mid;
             }
-            
+
             if (nums[mid] < target){
                 start = mid + 1;
             }
